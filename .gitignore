@@ -1,0 +1,58 @@
+# Build output
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# ASP.NET / .NET
+appsettings.Development.json
+appsettings.Local.json
+Properties/launchSettings.json
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.assets.json
+*.nuget.g.props
+*.nuget.g.targets
+
+# EF Core / local database artifacts
+*.mdf
+*.ldf
+*.db
+*.db-shm
+*.db-wal
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
